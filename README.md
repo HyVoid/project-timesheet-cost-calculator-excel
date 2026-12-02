@@ -1,5 +1,3 @@
-[ 🌐 عربي ](README.ar.md) | [ 🇩🇪 Deutsch ](README.de.md) | [ 🇫🇷 Français ](README.fr.md) | [ 🇳🇱 Nederlands ](README.nl.md) | [ 🇪🇸 Español ](README.sp.md) | [ 🇬🇧 English ](README.md)
-
 # Project Timesheet Template & Labor Cost Allocation Excel Calculator: Track Billable Hours, Resource Utilization & Project Profitability
 <img width="1920" height="790" alt="image" src="https://github.com/user-attachments/assets/c0974686-d76f-4d6c-a31a-543931f7dc2b" />
 
