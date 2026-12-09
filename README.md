@@ -578,10 +578,10 @@ Local hourly rate (`M2#`) and direct labor cost (`=I2#*M2#`):
 
 This product is maintained and improved through practical use and user feedback. If you use the tool, you can ask questions, suggest improvements, report issues, or follow product updates through the links below.
 
-- **Questions & workflow fit:** [Ask a question](SHARED_QUESTIONS_URL)
-- **Ideas & improvements:** [Suggest an improvement](SHARED_IDEAS_URL)
-- **Report a bug or issue:** [Open the product issue form](https://github.com/HyVoid/project-timesheet-cost-calculator-excel/issues)
-- **Product updates & changelog:** [Follow product updates](SHARED_PRODUCT_UPDATES_URL)
+- **Questions & workflow fit:** [Ask a question](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/questions)
+- **Ideas & improvements:** [Suggest an improvement](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/ideas)
+- **Report a bug or issue:** [Open the product issue form](https://github.com/HyVoid/project-timesheet-cost-calculator-excel/issues/new?template=bug-report.yml)
+- **Product updates & changelog:** [Follow product updates](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/product-updates)
 
 _Privacy reminder: Share anonymized or sample data only. Do not upload real employee rosters, salary or consultant rate cards, client project names, cost center budgets, Outlook/Teams calendar details, or Power Automate credentials and access tokens._
 
